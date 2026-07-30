@@ -1,0 +1,21 @@
+{
+  "name": "team-formation",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "concurrently -n server,client -c red,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build:deploy": "bash scripts/build-deploy.sh"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "overrides": {
+    "vite": "4.5.14"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

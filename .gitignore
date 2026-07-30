@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.data
+.DS_Store
+*.pem
+npm-debug.log*
+.env*.local
+team-formation-deploy
+team-formation-deploy.zip
+client/dist
+server/data
